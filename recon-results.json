@@ -1,0 +1,394 @@
+[
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-2MWS7SEKF0&gtm=45je66o1v873064968za200zd873064968&_p=1782490951003&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=675981061.1782490951&frm=0&pscdl=noapi&rcb=6&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=es-cl&_s=1&tag_exp=115938465~115938469~119027224~119576876~119576880~119576891~119576895&sid=1782490951&sct=1&seg=0&dl=https%3A%2F%2Fjuris.pjud.cl%2Fbusqueda%3FCorte_Suprema%3D&dt=Buscador%20Unificado%20de%20Fallos%20del%20Poder%20Judicial&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7840",
+    "body": null,
+    "status": 204
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-2MWS7SEKF0&gtm=45je66o1v873064968za200zd873064968&_p=1782490951003&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=675981061.1782490951&frm=0&pscdl=noapi&rcb=6&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=es-cl&_s=2&tag_exp=115938465~115938469~119027224~119576876~119576880~119576891~119576895&sid=1782490951&sct=1&seg=0&dl=https%3A%2F%2Fjuris.pjud.cl%2Fbusqueda%3FCorte_Suprema%3D&dt=Buscador%20Unificado%20de%20Fallos%20del%20Poder%20Judicial&en=scroll&epn.percent_scrolled=90&_et=11&tfd=12851",
+    "body": null,
+    "status": 204
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/estadisticas_visitas_y_busquedas?id_buscador=528&_=1782490947969",
+    "body": null,
+    "status": 200,
+    "responseSnippet": ""
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/arbol_json?_=1782490947970",
+    "body": null,
+    "status": 200,
+    "responseSnippet": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://juris.pjud.cl/busqueda/buscar_sentencias",
+    "body": "------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"_token\"\r\n\r\nIgnyHePKPiMibnkR6BupiEQESLliXGYPPDUSAmHe\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"id_buscador\"\r\n\r\n528\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"filtros\"\r\n\r\n{\"rol\":\"\",\"era\":\"\",\"fec_desde\":\"\",\"fec_hasta\":\"\",\"tipo_norma\":\"\",\"num_norma\":\"\",\"num_art\":\"\",\"num_inciso\":\"\",\"todas\":\"\",\"algunas\":\"\",\"excluir\":\"\",\"literal\":\"\",\"proximidad\":\"\",\"distancia\":\"\",\"analisis_s\":\"11\",\"submaterias\":\"\",\"facetas_seleccionadas\":[],\"filtros_omnibox\":[{\"categoria\":\"TEXTO\",\"valores\":[\"\"]}],\"ids_comunas_seleccionadas_mapa\":[]}\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"numero_filas_paginacion\"\r\n\r\n10\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"offset_paginacion\"\r\n\r\n0\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"orden\"\r\n\r\nrecientes\r\n------WebKitFormBoundarynnRot89B6wSeXWHE\r\nContent-Disposition: form-data; name=\"personalizacion\"\r\n\r\nfalse\r\n------WebKitFormBoundarynnRot89B6wSeXWHE--\r\n",
+    "status": 200,
+    "responseSnippet": "{\"response\":{\"numFound\":292333,\"start\":0,\"numFoundExact\":true,\"docs\":[{\"gls_sala_sup_s\":\"SEGUNDA, PENAL\",\"flg_reserva_i\":0,\"gls_condicion_publicacion_s\":\"Con interes jurisprudencial, no anonimizable\",\"gls_corte_s\":\"H. Trib. P. Industrial\",\"sent__crr_documento_i\":8203200,\"rol_era_sup_s\":\"52905-2021\",\"era_sup_i\":2021,\"resultado_recurso_sup_s\":\"SENTENCIA DE REEMPLAZO (M)\",\"id\":\"8203200\",\"cod_alerta\":0,\"flg_confidencial_i\":0,\"id_redactor_i\":0,\"gls_tip_recurso_sup_s\":\"(CIVIL) CASACI\\u00d3N FONDO T. P"
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://neodgnejhhhlcdoglifbmioajmagpeci/img/anticaptcha-logo/32.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nconiknmmhhhffhmbknbplalknajiaef/icon-128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nconiknmmhhhffhmbknbplalknajiaef/icon-16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome://rumola/content/rumola48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/rumola128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/on.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/rumola48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/assets/images/icon16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/images/icon16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/images/icon48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/options.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/img/mining128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/img/mining16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/client/dist/index.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/pixel.gif",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/icons/agenty-100.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/icons/agenty-16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/core/sgplus.css",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://cplklnmnlbnpmjogncfgfijoopmnlemp/skin/logo24.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://djflhoibgkdhkhhcedjiklpkjnoahfmg/spoofer_cs.js",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://djflhoibgkdhkhhcedjiklpkjnoahfmg/jquery.js",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/images/icon.addressbar.gif",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/manifest.json",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/background.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/popup.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/TSPD/?type=22",
+    "body": null,
+    "status": 200,
+    "responseSnippet": ""
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/arbol_json?_=1782490947970",
+    "body": null,
+    "status": 200,
+    "responseSnippet": ""
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/estadisticas_visitas_y_busquedas?id_buscador=528&_=1782490947969",
+    "body": null,
+    "status": 200,
+    "responseSnippet": ""
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/TSPD/08a336eaa2ab280020e49f1bc833a83cb24ec564a8cb8601bdcbc10fc01e45fbbad7721714ba22917db77fbac0e99b79?type=13",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "200812bfa2380718000ba0ba4ebdc28d21142c2ae762af1d35e601fe77862f0ae5f80008a336eaa2ab20007af1776bf78a87826e7d22261f77960faed3045ec438bcc591f9c564343316920854d8203908c800e5eac8de7e2c4d71ffaf3e9ee5a96e225133800b0afafa308c0618f1133a8e1408b694b8c7469e4fbbc864cc868319c86b827ad15de0dd80f4e751acefabfed0a60fb7fe0eebcf5ad5e03a3dd30bb088c7db55c4c14cff43b94cfd934d9d64a1cc5b1387a92b264d180e718afcbf00808abebca6f502feaf62ffae5f33bee597b75926f2741d9976f5cbd31d43db1336c4709e2105044449d698bc7d5ee882a2a94de77bb3bdf4"
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://neodgnejhhhlcdoglifbmioajmagpeci/img/anticaptcha-logo/32.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nconiknmmhhhffhmbknbplalknajiaef/icon-128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nconiknmmhhhffhmbknbplalknajiaef/icon-16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome://rumola/content/rumola48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/rumola128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/on.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://bjjgbdlbgjeoankjijbmheneoekbghcg/images/rumola48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/assets/images/icon16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/images/icon16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://jnhgnonknehpejjnehehllkliplmbmhn/images/icon48.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/options.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/img/mining128.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/img/mining16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://nndknepjnldbdbepjfgmncbggmopgden/client/dist/index.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/pixel.gif",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/icons/agenty-100.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/icons/agenty-16.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://gpolcofcjjiooogejfbaamdgmgfehgff/core/sgplus.css",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://cplklnmnlbnpmjogncfgfijoopmnlemp/skin/logo24.png",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://djflhoibgkdhkhhcedjiklpkjnoahfmg/spoofer_cs.js",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://djflhoibgkdhkhhcedjiklpkjnoahfmg/jquery.js",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/images/icon.addressbar.gif",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/manifest.json",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/background.html",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "chrome-extension://iebpjdmgckacbodjpijphcplhebcmeop/popup.html",
+    "body": null
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/recaptcha/api2/reload?k=6Lf5adcZAAAAAGCJfAo8YQ2jb6uYZ2VE-AwHnUmk",
+    "body": "\n\u0018MerVUtRoajKEbP7pLiGXkL28\u0012�\u000e03AFcWeA4P6urndvkXOP9pgMLtsfjuwTmYkKi8_3LXfx_gwKRi0e44kFNS2LcxP3NDtrAEz2nw_fOYrYrRGmO5d3-3STUEg3KQCaHS9KKsQlgYp0p0_03K_tU8lbdgWhps7cgCHcfQW73cwHSg89IFyrAS_0tR4qmiKgJCWNchyJGIhr2Mm9HA535uJQnPdRFrwxrw6ehFxINE93hzRFtha8_oghUgBSaBJPeCJlrTmkDKXBwFHixZSeWRyOFcm5JabFDKVzavlbjEUlclS_7N8DKOHjzh9PkNnFB3yG3OxyaVUDtA9qRHV-p0ot1fKO0EZltzRRNHAXuONugwhx6Xzr392G5L9hAigaskCgGgXaQAiTvvhOEcDR1NC3lEaTlwG6DxjCWgtiIWNyj410p3ka3eayVnlo8ZF7ZGfFJa7K0HbsuEyXk027ohD89b3HqjCB22zEti9TCrn18TDWplAXM6WO82-QKT25Uil8Ks1p7fGeZKRvSTLnsS5jQwoNRXjFODhU7NRMZndBE6YHFwxhAsWFmtI69NfIXaO0kJauFhr7OL1hxn4hppePuQZ-RiB-yrCdc6QjIoaQ_cpe8EpKbfdQagq1Rb3tSWFRP_eL6i3jW2qFmc-e9EYqX5DmwKOJSpBFT4hmRonniY5FzPa0SPDHjx9W42uhNyb3J1EjziRxTUhF60_KmB4UNNhM8wloVML31k749bW7X5LYfsfTwhwVP3GWOjQL70ekiGhJfQe94B6wfzXN9ppJ89e0ol051le2EQTdPm7ABHHVzzYx6JSYSq0WnyHWvFAZCvgiQXYIjU6i-YVAnrqquY_zgCbc-VAlDVvvgZKMQU0cn3u2JM_xYYE8l_dFuki8IxvhloB5V2C4zALqX00qrr4qoMTw3UWiNzy7h5KAqRWndV0x-hPlA_uFKo4qYnVDsK8cJkh6xmpQ-QumwAaEggkcjFZ5RZfWngCJqhAGQrcv3vhqZI4Q7sbxDvyAD98u8G-m_Peel2oXE0iKPZEaH4qQ0ODr8Rgpszcat2847OQOdpbP3FmciriKvqxBmOWzonGvokNS3JJO3IHVuZKINDc4mujNFuGV3PA-l0-WOrVZXku7OOaKaPUoeuf7zDHnxDX0AKsKZcQOwMlS4RiOLu8R2Ds-auFt54sPWBEy6cux5RwCkUfJMAQQxu9zlZguYIyI01AgMSfd-wwNJt71gev-NhT5Tt2imBhxuLsxTeXZ9eoQ0197AusOFF7e9kGm-Kzz3TV1Aj9GOWrOULKi0tATZlsxZ-54_YTVj8FTv0EbCkzlRdfyyGPr9zdwAs5TRlQR2d-HOgZHvP1XSZS4xpk_CczWbX5QWucG9KM9hSiTvfHtQjjB2EckJ-d4qVmt7tC4HJnnVAxH7SfepBFRYV5yRUVz4nuKDTMjwqz7oIJfYOFzgkOlYpsyD955wxMu6-N4A5MdtsE9Z_YVfpsPHV34eMafZsxm6zzjcVYhSvVvKOp3_0TwU3yLdbiHbVpM-McE25gSdvcJ3H4AsQmlHYjeIYz2EkcVNiwab9Iski8SgfIhxC4_xgAgx9KoyEJIz0sfiFP0H8PY1tSEN0dMncNhOUmrXFuI898XFubjkBn2QhIQduVpkQrSY-AX8IGY0pPOoShOw7t9LSrvnnMdgfcRoOdT3Rx_saO7K5mXK2DtDLKQ1GmlLZXXBBzKtcc2BCvhwYDUZkQ2Tv_v5CKN2jOKo1KPuZ3z-7FgM5olIuuynC2PXPdJtWssnpEWOa8tME8kLFnnm50EtojnXT34ug3y_zq8Note-3ngaJVyzR7QjVfkI32xMC67PCWA*\u000b-15526612672\u0001qB\bhomepager(6Lf5adcZAAAAAGCJfAo8YQ2jb6uYZ2VE-AwHnUmk�\u0001�&0pFW9GWW6z2bCDmN4D2u3DCG4FGC1yhV_0FOovh13x166BltwB2OvBBmwDFitwlm1AVZrAl6q_xSrB1OovVSw_FFm_Vml-g-mAk6juE-r90xh5QF5yh90ySB3yC1yxxxxxhtyxxpv6hmWwxht6Bd0wRd7yBVqxBRqwBVqni5SrfxHxyZu8ieN3EGHziVW2ziM6xeWsQZAnzaS3jNI3zuH3PGI5DCFmjGN2S5D2jaC1-yD3yuAlSyI1Ck-1TF90udrhxxWrQxUs_5SlhA_ki5et-dOuRhCsxY6px5ZowZwpOJpzxJxxfRRsQN0pfNthw9GuRJim_tRovBOovlUnAk-twwce9cvh9okg9kqqc1RbQJYfBlpl_IrasklfNEkctEnd_cbn7tQh989j-pmh8YtkQQfmPsLasYgbcQTcsgamLxAXPE9oLAPacMVargXbb09YeUBltxFlvpBdfIskrYtneoRaNr7WrYQXbQDYrgGiKwwTOEkgPX1VK4HYLT9XLEJgqYqRtsEmpr5U64EVaIBVq4nS8_rgKknicc2ltISbKATj8P0SbjlRKD1UJ_tTKH2cpYaNssvTLogc7YIZsAQb6cSd5TrYKnqVrAEYYPiPpLtPIvqP5IQNLjUaZ4DP9IRVsgAatL8M88kJIPdN4rcLIvgNLHVWXUKSpYKHn3ZLoPaJoXaLKvPU28Ea6DiKW3MJoDSKnXUKXr6HqK-U7wCEnHLJXbQGnnOHZ_DR2P4Rae3FnLMGXC_HnPCRGjsCJ3mFp2xEGrDFGjDFWm9E2u3Fm69PGDkAJXKTYXcKpvpPpnPD5jNRn-0IH6kA1-zCV-sC2CvMVXsSJTp_oKeM1OoSJ2nAVrzHXe5JIbhEomY91GsAlOg_1WqJUnN6X7LBz2c-FKf9kWk-FHK7nKOI1vTBo2M60Wb8kuY9kuZ8EOS9EmdFzu_23DWCS-O6j-a6TeW6kO84HfTH3SJDSm-5kmM5U6i-DV72jaM3TiQ3DOJ5CyO4zGx1Vl1Ckm6FDCk6D-W50C6ESuB9EOP0yqlFky5CybA8GyhEUSqyjuVDzq89GeX6GF55Fe93iG83j-Z6WNx-EuW9T9uzFur_l1t6CmawzNq0BV72xZx-TaA9DGlvlZ-7kl48TCaqgljug9qvwtpuhJosBJntTVZ3fmO2Td89U194vZVrwxZsQZfrglbsPxZswCBpSlF2vpzmfhSrPtQoQBWqSZKzup_sz4-nfdQp_dGpftLy-9zjyRenjiCuvWIjOtHne9MlPNEmRk9wd1yyP2GtAWFnBpiuv1er-g8wxhQ1ipLxyqAqRp-1QlKoPJfsvRNpfB2y_ZsuyRZiex4reteie0xldpLvh8-qedFouZmfwZln9BBovVetfg5lNJBmthroM9qvt9au885iuBAhvI5ptpCiPtCleA2uOg1bdlJp_oshMsxiQsgtPQqfcMmkulcZtQVgdpGbPA5ftFDjNI5l-Ewq-opY_ZOiNxHXclDhfwlcbcneLUOi-QcW8kemtRHjMRKlMUlm-kaltExfK0oneE8fOcxib3-haYXVMz9eKctlaonaskUf8j3k90dXr0mcp4nfJoIjtUZbOAHbOI0W9URXeAgZbwgXaz0cs4DacoHetr7Vs4uZdgiRI0YUawgb8cae4r2SKwKSY8JUaIUS7Ame8_5R6AYTIccVsEEVbv3U57vYcgOb375c7P1LYPrRZAaOpYLQX7pP6QTRrEGO6HharcAM6EUM64OOZzOV7vaQ4vMU67IT4TaRbfjWaYKLbT6WpbENIX9OoDgLqHEVZ_5LKTRTqoEIorzEoHQF6nhIX3pNXrrVJrKNHfpRmC2QnfcMnbwHHzEKqPqAnvYHYHGGYvUS3OxG3fAQovmFJa9NVzaFpHRHm2nQ2HGNmXaLZfINF_g-2zVL2fADoS1PHzU_I_QCl61J3XTIm2i8Vu1J4rBIGrOA2nM81rJIUi2HYWXJFjZ7kGqI1jT-FuB4DqU5juJ60C53WF9ElKvAFK8_1usEUN52DSO2zKB4DSNBiquyl-W72CT5y3H6FKU9Ep760GW_Ei7FEieFDytECSU5kqd71Z00DqX81av_jSr3lJ2_VVvyVuC4jCMBC6A4SKK_j6M2jek_zGMBy59_S5_zyuczzOIziKZ-SF86zaL8yJ56yuLATVTsgxmtxJbug5m4ASIpDllxUaV7BaN3kuQoP9ZsglfswdZsgJbpghdqytP0--EwEWImPdTpwFWoP9TpCVJzel-1vl0oylqyTt-1CZ3ryiK4Td_ujRh1Sd-wxVF3QBZ0-8zkuxHne47mu4_wORohBlVyguCsQl2mBpeoyZ-1x13rQZMnf1KrPBMxPRSi_JDwfpGmAxmtvNvoAs3t_RShskohNczhNEwg91Wev4ar_xtnuZtkPA-fwY6j_hDkBBUseprn85GtfFHhgk1htoznAQ_q8Y8sP8ehOkrh9o-kusUdAtengNTk8IlZucVjvU2iK4NZ8ISbrYVaME7X-P_lMwSgLongvANc9YNp90ckNgaY9tFetQfi8AolPYXebH0U60HWbH8W64CgaUAV68BTtLug-P7be4XYdYigeAvaNRBauDoR6H7TKPwT6L2dZkdOa8PWsU3edgZgLgWepgXRK00M5LtQJ3yP5bqPpPoOZvwPr7iZoIXWakFPMMda6b2eowoU50XbqIBSoz1Va8CbrsTes_0Z5z1N7v9S7wbH37YMoHXJ4bZKqzQVHAFPZoQZI7uKsURRZ4TNpDhasIEWqEBJn_LSJQSVJLtN3TnQLm5GHTMHHPBIHLNRmruCoDfPrPDSqjJF5zBPqbnTZzAMXjJHli3E2u-FWC6DmPlCY2pPnneHJ7WMI7NG5f3O3bvT47WLmDzOIPZBo3nH3PVJXye_VexA1imBVesK0_T74Tj_mrpJI3A-3blLJXBDHWfFYa1817KGIG2OoDSEGfmF17WBH2yKmLdK1jM4D-b80eb6EeY722RFWq_21bIGXHOHH_U-XPSJHfE1jWA5DyW1GSIDCieGHfJHG3OGyWEzzOL5SOz11t3-G7I0j-O6m-zFWBz0h2C2RysASV-zxqkC2WwEG2-wlJ2-k-3E1-0ySRzzB1oAzSy5lSY5lWS5zN4DF61_0F2AkGLAV1v4SpwBiCrvE-u_U2O9Cpw5Tl_4kpoAkeQ4EZ4_jif20OK8FWc30No-iOm31Ngrx-C1UWRyQdu-Duhtylgr0Jw9kVY1kCT6QVqzSBc3QSb40CK5xtXzP54ySyW6ABgq0KPoxNupy2KqfZk6h9fpBhe4PtR0wOGwAtPzjlN0CRbqvdrufpPiRk91DB80eZ92SV6jxN71yN4jew3kOEsrCh3sgphsvYpud100Bxxhh15xRovxiJuw9hcxCBswdYxgNkqdflTkwo_y-9imQ9PjMZWehFtuQ4juhZit8xQuBRgtcondM0eacdoeedifuRjlQkxiuhSsuc5owkut_dbtA00jsU1cOtWhdZVk-oQpvk6rcEuWuoOkvpWovcMZbYRYKsonN5AedZWe_cziv1LotgIg-QJhaQ0WNxEoOxBVq8AWar1W-IIXOQJaeslkes7lvMdV5oqTtI6luI3TKX2T6DrTqhBf70JXaQWTLEfitD8k-MEVarkdJgchOAsgZbvQJnqNboAiJ30gpwehL8RgsbsW8_8YbcLVsYwfM4Og5MfP7AnaqD_WKgYW7ziPoUQbI8PSMLeN7HxUYYSK8wkVYYDUH4UNKb0ZpoZdZvqU5vaYIvgGqrOUroWYrfMJXbPIGsHSZLxNbjzZ5PSV4K8THD0XLgEWW7HGHHCDY7pPLHrOJHCNLH5JF7uEpb-Wqb7EGm6GmSvU6P8T5n5R6LPDo3dKV7-TovhH2fwJWDyNKjZI3rQO464TG_ZKHbtIZWwTHbUKJrtOXi5DkjY_IDoRJDl-lOk_06Z_5XXP1fXM2bWDFPBFGHeDG_nMIebJmrZK3Hl9mGyJXy5OoSeM4XgAoHK9H688WK7EXij-DLC5n3ZJXqPE3vXI3iN5zeQ4SytCj3XB0rVHWu96UN9DTHIJHDF2l7GIm7D2DGC2yx3_jOk_VO65Tp0BCisFHC8ESaA0Cl6xWi-7Vie4ybB1luTDjurC0m5Cid4DSV-zzS-71CZCTuXDGR_1A6ewkauClarwBlqwxRf5yqk1jaC9DtlyFKvABlq9E5nziqC7VCP8VZxxgCQtDig_EidsgtctQZRy05wvDCF0EFf1g2S9TxnvPaGqi6W8j6TqApSq_xH4kmZvTaT3CZ6uEVRtwxhvDeO6BR05A5V2h1qvT6M6h-L4zWQ3wpquBVa4CNqsDZLoQB92jBJnwp31BZAwDR_qvtb3SSHvQuB0Rpe1Qw_yPhroiN8kwE-0yR8n-d4oeFSpRY1o_xGnCN6hhJRwxdwvfNFqSBByyJpi9xxtB1De_ZSlNwuoQ8wgPhtgPRtvexMwA0mlAojncxHmwczvdNpkP9Slg1GpA0vZPQYnARgrAEWcsAZarUas_Yfr9taff1ea8Adsvk0rd4YpMMpgfRKr-s2f-BIntEeXbcgos5JivUtftEinegxkuUrbsweYu0jnuBAXLZDjc8ciawSoLA_i-scnuUhbdxFbOoNUsIXYaQddqo4brkaUMw6YaMoU8I4bqP6Tdgme7k2WNEIa7IXRLvyis8OaM8Lgtsvi8AoZ5QMYpsNVd3uWpvphrgXeanmdqrsTtQdUr4gadYIeKIFX8UUWokUdqkRQ7sZdaruV4wSR74hdp_3YpPXdLn9UcjbcqIYZJXzO6LvcXz1Qo_tP7nuW58RMGr6T3MKZrIHHKC8MpHwN3T8W7LMUK7HVaP_QK_3UHvQCmnFF2_FGXDIHWy7HXLAQGT7V6P4DaQATKG2OlbrKGT_VH_cUYXQRXX6H5v1PYbtKabaR4LSJpXFSHGvKZnBFnDpF46e_VmrCVemBVasK4A�\u0001�\u0002tbMywxNjEsNzI4NF0sWzEsMzM2LDc0NDddXSxbWzIsMTIwLDIyOS42OTk5OTk5ODgwNzkwN10sWzIsNjAsMTQ0MS44OTk5OTk5NzYxNTgxXV0sW251bGwsbnVsbCxudWxsLFsxNyw2LjMzNTI5NDExNjk0NTgyNzQsMC4yMTE2MzI5MzM3NTI4MzQ4MiwzMl0sWzAsbnVsbCwwXSwwLDAsMF0sWyJqdXJpcy5wanVkLmNsIiwid3d3Lmdvb2dsZS5jb20iLCJ3d3cuZ3N0YXRpYy5jb20iLCJ3d3cuZ29vZ2xldGFnbWFuYWdlci5jb20iLCJ3d3cuZ29vZ2xlLWFuYWx5dGljcy5jb20iXSxbNCw3OTFdXQ�\u0001�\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�\u0001\u0003W10�\u0001��\u0001�\u0001��\u0001",
+    "status": 200,
+    "responseSnippet": ")]}'\n[\"rresp\",\"0cAFcWeA4vCc9yYpO85KeQh24fFez_iic8hihWtfnn7lWO_QksFYPURyTY_10Pv9A1BKxxvR-LaKvaxH9-EOOOVefDUZADSRoe35yzviQULdahiMHUtfWas6WmEh4AszdZLNsvwFFIjmUjb9kHFMKjFeOjKga4rit5stJGQgoOtCiOm0csyA5ANDjcZqjPG_v2uBhQBBFxcLDwFyKdtI7jhwvAnuqXk50bx8-xngaUCLAJCMHHyFGCbsy5Gqa-xpnzRe6d71Rv223cE2F4tN80vYiDF0Q5ceC46_cAgQYdTOBWfwpvXZh2o7UXJt1JsyFseMFWwlQFNZae0ZF6eyPxa7X9xvr0_ysB3SDTLFgFY292JAsUmxepmTGEfR5CWRfgGacDQJ72LUpI7BoksQQUBZT04Z8JLQh8tGVyC5P2vU9xE3OR1ATXtb9Zs9nJ2AOTrtthMQ0zTGKkphqTyh86pV1tjAwJRAFbufm"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/estadisticas_visitas_y_busquedas?id_buscador=528&_=1782490947969",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <11224827228631282002><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/estadisticas_visitas_y_busquedas?id_buscador=528&_=1782490947969",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/arbol_json?_=1782490947970",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <11224827228621613195><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/recaptcha/api2/clr?k=6Lf5adcZAAAAAGCJfAo8YQ2jb6uYZ2VE-AwHnUmk",
+    "body": "\n(6Lf5adcZAAAAAGCJfAo8YQ2jb6uYZ2VE-AwHnUmk\u0012�\u000e03AFcWeA4P6urndvkXOP9pgMLtsfjuwTmYkKi8_3LXfx_gwKRi0e44kFNS2LcxP3NDtrAEz2nw_fOYrYrRGmO5d3-3STUEg3KQCaHS9KKsQlgYp0p0_03K_tU8lbdgWhps7cgCHcfQW73cwHSg89IFyrAS_0tR4qmiKgJCWNchyJGIhr2Mm9HA535uJQnPdRFrwxrw6ehFxINE93hzRFtha8_oghUgBSaBJPeCJlrTmkDKXBwFHixZSeWRyOFcm5JabFDKVzavlbjEUlclS_7N8DKOHjzh9PkNnFB3yG3OxyaVUDtA9qRHV-p0ot1fKO0EZltzRRNHAXuONugwhx6Xzr392G5L9hAigaskCgGgXaQAiTvvhOEcDR1NC3lEaTlwG6DxjCWgtiIWNyj410p3ka3eayVnlo8ZF7ZGfFJa7K0HbsuEyXk027ohD89b3HqjCB22zEti9TCrn18TDWplAXM6WO82-QKT25Uil8Ks1p7fGeZKRvSTLnsS5jQwoNRXjFODhU7NRMZndBE6YHFwxhAsWFmtI69NfIXaO0kJauFhr7OL1hxn4hppePuQZ-RiB-yrCdc6QjIoaQ_cpe8EpKbfdQagq1Rb3tSWFRP_eL6i3jW2qFmc-e9EYqX5DmwKOJSpBFT4hmRonniY5FzPa0SPDHjx9W42uhNyb3J1EjziRxTUhF60_KmB4UNNhM8wloVML31k749bW7X5LYfsfTwhwVP3GWOjQL70ekiGhJfQe94B6wfzXN9ppJ89e0ol051le2EQTdPm7ABHHVzzYx6JSYSq0WnyHWvFAZCvgiQXYIjU6i-YVAnrqquY_zgCbc-VAlDVvvgZKMQU0cn3u2JM_xYYE8l_dFuki8IxvhloB5V2C4zALqX00qrr4qoMTw3UWiNzy7h5KAqRWndV0x-hPlA_uFKo4qYnVDsK8cJkh6xmpQ-QumwAaEggkcjFZ5RZfWngCJqhAGQrcv3vhqZI4Q7sbxDvyAD98u8G-m_Peel2oXE0iKPZEaH4qQ0ODr8Rgpszcat2847OQOdpbP3FmciriKvqxBmOWzonGvokNS3JJO3IHVuZKINDc4mujNFuGV3PA-l0-WOrVZXku7OOaKaPUoeuf7zDHnxDX0AKsKZcQOwMlS4RiOLu8R2Ds-auFt54sPWBEy6cux5RwCkUfJMAQQxu9zlZguYIyI01AgMSfd-wwNJt71gev-NhT5Tt2imBhxuLsxTeXZ9eoQ0197AusOFF7e9kGm-Kzz3TV1Aj9GOWrOULKi0tATZlsxZ-54_YTVj8FTv0EbCkzlRdfyyGPr9zdwAs5TRlQR2d-HOgZHvP1XSZS4xpk_CczWbX5QWucG9KM9hSiTvfHtQjjB2EckJ-d4qVmt7tC4HJnnVAxH7SfepBFRYV5yRUVz4nuKDTMjwqz7oIJfYOFzgkOlYpsyD955wxMu6-N4A5MdtsE9Z_YVfpsPHV34eMafZsxm6zzjcVYhSvVvKOp3_0TwU3yLdbiHbVpM-McE25gSdvcJ3H4AsQmlHYjeIYz2EkcVNiwab9Iski8SgfIhxC4_xgAgx9KoyEJIz0sfiFP0H8PY1tSEN0dMncNhOUmrXFuI898XFubjkBn2QhIQduVpkQrSY-AX8IGY0pPOoShOw7t9LSrvnnMdgfcRoOdT3Rx_saO7K5mXK2DtDLKQ1GmlLZXXBBzKtcc2BCvhwYDUZkQ2Tv_v5CKN2jOKo1KPuZ3z-7FgM5olIuuynC2PXPdJtWssnpEWOa8tME8kLFnnm50EtojnXT34ug3y_zq8Note-3ngaJVyzR7QjVfkI32xMC67PCWA\u001a\u0018MerVUtRoajKEbP7pLiGXkL28\"�\u0001\u0018\u0001*v\n\b\b\u0005\u0010�q\u0018�\u0005\n\b\b\u000b\u0010��\u0001\u0018O\n\t\b\u0006\u0010��\u0001\u0018�\u0003\n\b\b\u0003\u0010�q\u0018�\u0016\n\b\b\u000f\u0010�v\u0018�\u0006\n\b\b\u0001\u0010�t\u0018�\r\n\t\b\u0002\u0010�\u0001\u0018�\u0004\n\u000e\b\u0004\u0010�\u0001\u0018�\u0001*\u0003\u0010�V\n\b\b\u0014\u0010�8\u0018�\u0001\n\b\b\u0012\u0010�:\u0018�\u0002\n\b\b\u0013\u0010�q\u0018�\u00058\u0002@��\u0001H��\u0001",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "https://juris.pjud.cl/busqueda/listar_georeferencia",
+    "body": "------WebKitFormBoundaryultyBhmKawOLYuxZ\r\nContent-Disposition: form-data; name=\"ids\"\r\n\r\n[\"109577\",\"110710\",\"110713\",\"110719\",\"110722\",\"110804\",\"110807\",\"110808\",\"112129\",\"112799\",\"113178\",\"113185\",\"113196\",\"113197\",\"113199\",\"113201\",\"113203\",\"113204\",\"113226\",\"113227\",\"1556873\",\"1556894\",\"1556895\",\"1556979\",\"1556980\",\"1556987\",\"1557208\",\"1557209\",\"1557251\",\"1558531\",\"1558627\",\"1558833\",\"1558890\",\"1558891\",\"1560881\",\"1560882\",\"1560883\",\"1560884\",\"1561023\",\"1561024\",\"1561037\",\"1561810\",\"1561883\",\"1561886\",\"1561887\",\"1561897\",\"1561898\",\"1561899\",\"1561942\",\"1561943\",\"1562080\",\"1564422\",\"1568630\",\"1572107\",\"1572123\",\"1572124\",\"1572125\",\"1572197\",\"1572198\",\"1574063\",\"1584131\",\"1588846\",\"1588847\",\"1588848\",\"1588854\",\"1588926\",\"1588927\",\"1589155\",\"1589854\",\"1589855\",\"1589895\",\"1589896\",\"1590028\",\"1591198\",\"1591199\",\"1597490\",\"1597510\",\"1614637\",\"1614638\",\"1614641\",\"1617563\",\"1620105\",\"1620107\",\"1622086\",\"1622109\",\"1622204\",\"1622252\",\"1622274\",\"1622313\",\"1622326\",\"1626477\",\"1626706\",\"1626780\",\"162983\",\"162984\",\"162990\",\"162991\",\"162992\",\"162993\",\"1632643\",\"1632644\",\"164090\",\"164091\",\"164101\",\"164102\",\"164137\",\"164609\",\"1652181\",\"1652478\",\"1654883\",\"1654884\",\"1654885\",\"1654913\",\"1655930\",\"1656036\",\"1656043\",\"1656148\",\"1658515\",\"1658517\",\"1659003\",\"1659037\",\"1659038\",\"1660973\",\"1661286\",\"1661293\",\"1662420\",\"1662436\",\"1664153\",\"1664171\",\"1665248\",\"1665334\",\"1665551\",\"166556\",\"166557\",\"166571\",\"1666367\",\"1671213\",\"1671231\",\"1674530\",\"167454\",\"1674868\",\"1675972\",\"1675973\",\"1675976\",\"1675985\",\"168055\",\"168056\",\"168057\",\"168058\",\"168059\",\"168060\",\"168259\",\"168260\",\"168268\",\"168269\",\"168271\",\"168295\",\"168297\",\"1734577\",\"1734788\",\"1734789\",\"1734921\",\"1735940\",\"1735968\",\"1735986\",\"1736000\",\"1736001\",\"1736036\",\"1736040\",\"1742431\",\"1742885\",\"1742919\",\"175820\",\"175894\",\"175918\",\"175943\",\"175944\",\"176528\",\"176538\",\"1766981\",\"1766982\",\"1767210\",\"1767300\",\"1767375\",\"1767428\",\"1767496\",\"1767500\",\"1768732\",\"1768743\",\"1768825\",\"1768852\",\"1769297\",\"1769309\",\"1769310\",\"1771698\",\"1773341\",\"1785656\",\"1785668\",\"1785691\",\"1785692\",\"1785707\",\"1785847\",\"1791147\",\"1791148\",\"1791290\",\"1791815\",\"1794711\",\"1795049\",\"1795768\",\"1795795\",\"1796332\",\"1796410\",\"1798790\",\"1798791\",\"1798800\",\"1798806\",\"1798828\",\"1798888\",\"1820293\",\"1820318\",\"1820338\",\"190910\",\"191190\",\"191193\",\"191200\",\"191201\",\"191203\",\"191216\",\"191220\",\"1979467\",\"1980429\",\"1980437\",\"1980481\",\"1980517\",\"1980521\",\"1980619\",\"1980641\",\"1980749\",\"1981561\",\"1982287\",\"1982289\",\"1982302\",\"1982311\",\"1982324\",\"1982383\",\"198847\",\"198848\",\"206487\",\"224590\",\"231672\",\"231879\",\"231949\",\"231952\",\"231953\",\"231954\",\"238392\",\"238393\",\"238959\",\"239349\",\"239424\",\"239456\",\"239461\",\"239882\",\"240932\",\"252792\",\"252813\",\"252816\",\"252817\",\"252891\",\"255295\",\"255296\",\"255306\",\"255307\",\"255308\",\"255309\",\"255333\",\"255335\",\"255339\",\"255340\",\"255374\",\"269309\",\"269390\",\"269826\",\"271889\",\"274988\",\"274991\",\"295883\",\"295896\",\"295905\",\"295912\",\"295922\",\"296293\",\"296294\",\"296342\",\"296369\",\"296378\",\"296814\",\"296816\",\"296823\",\"296835\",\"296836\",\"296839\",\"296841\",\"296843\",\"296844\",\"301542\",\"305693\",\"3067455\",\"3072992\",\"3076091\",\"3076644\",\"3077688\",\"3078203\",\"406176\",\"406185\",\"541797\",\"541799\",\"541828\",\"541829\",\"541831\",\"541848\",\"544817\",\"544818\",\"544819\",\"544839\",\"545521\",\"545904\",\"545905\",\"546186\",\"546193\",\"546213\",\"660810\",\"660816\",\"7421025\",\"7421026\",\"7421027\"]\r\n------WebKitFormBoundaryultyBhmKawOLYuxZ\r\nContent-Disposition: form-data; name=\"_token\"\r\n\r\nIgnyHePKPiMibnkR6BupiEQESLliXGYPPDUSAmHe\r\n------WebKitFormBoundaryultyBhmKawOLYuxZ--\r\n",
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <11224827228645305481><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/busqueda/estadisticas_visitas_y_busquedas?id_buscador=528&_=1782490947971",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <11224827228621300682><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/TSPD/08a336eaa2ab280067cc9971386a9b1b3bc37c4bd4644ae424bf006977aece942dbe701ab33a7bd32509622e565f15c9?type=13",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "2008541889bc071800d4af44617c9207b2142c2ae762af1d35e601fe77862f0ae5f80008a336eaa2ab2000b79e0f0d36f7a50d1532fa4b6bcf2121b47c5cd6fd1b139f96098634ab3f9654084076b74208c800eeed6310df029ca0ffaf3e9ee5a96e225133800b0afafa300aaa93483713c3152d9fcbf55237896ea6acb0cf94c6a201e38daeed94577abbf754f5f19da2504924ba9a679a432af92b3787a934c0dfe027eb7f666ee1a67a148dc5cb3d713d0c4d07d8537f8dd0c90ef5d058bf1d715083dbab999cc4477176c2b2f174fc54bbcb45aeba34538e255a4b6c9615db11148fe7ac99dd921438fc66a8c25771402ffcfa0eb1093d7a"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/TSPD/08a336eaa2ab28007ab231a2a50d90efac8ded886cb9622d62fd58164a5e15093e87ae1bf7d6196a960b3cf79ddcd734?type=13",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "2008d2a64678071800e53ce1666b9ba7f8142c2ae762af1d35e601fe77862f0ae5f80008a336eaa2ab200061f7dc3aa835b5be1d5076f0aa5af0292da321339f838d9fc3f8cf230f4382b3080563fa4408c800d94f71d067f40124ffaf3e9ee5a96e225133800b0afafa300aaa93483713c3152d9fcbf55237896ea6acb0cf94c6a201e38daeed94577abbf754f5f19da2504924ba9a679a432af92b3787a934c0dfe027eb7f666ee1a67a148dc5cb3d713d0c4d07d8537f8dd0c90ef5d058bf1d715083dbab999cc4477176c2b2f174fc54bbcb45aeba34538e255a4b6c9615db11148fe7ac99dd921438fc66a8c25771402ffcfa0eb1093d7a"
+  },
+  {
+    "method": "GET",
+    "url": "https://juris.pjud.cl/TSPD/08a336eaa2ab2800ee586b4fb359f1cd76a65962e9e31eae8b9376e51dc2072bafacb4777a60a164f850ac6f0f9ddf13?type=13",
+    "body": null,
+    "status": 200,
+    "responseSnippet": "20080f9b55c3071800b0a22afe24a21e8f142c2ae762af1d35e601fe77862f0ae5f80008a336eaa2ab2000cf4a53c41fb592ae9490687bda22cf62384330dcc93246c7739fb6517d10424908c3e6cfbf08c800a7e8b1ae3ecd7558ffaf3e9ee5a96e225133800b0afafa300aaa93483713c3152d9fcbf55237896ea6acb0cf94c6a201e38daeed94577abbf754f5f19da2504924ba9a679a432af92b3787a934c0dfe027eb7f666ee1a67a148dc5cb3d713d0c4d07d8537f8dd0c90ef5d058bf1d715083dbab999cc4477176c2b2f174fc54bbcb45aeba34538e255a4b6c9615db11148fe7ac99dd921438fc66a8c25771402ffcfa0eb1093d7a"
+  },
+  {
+    "method": "POST",
+    "url": "https://juris.pjud.cl/busqueda/buscar_sentencias",
+    "body": "------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"_token\"\r\n\r\nIgnyHePKPiMibnkR6BupiEQESLliXGYPPDUSAmHe\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"id_buscador\"\r\n\r\n528\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"filtros\"\r\n\r\n{\"rol\":\"\",\"era\":\"\",\"fec_desde\":\"\",\"fec_hasta\":\"\",\"tipo_norma\":\"\",\"num_norma\":\"\",\"num_art\":\"\",\"num_inciso\":\"\",\"todas\":\"\",\"algunas\":\"\",\"excluir\":\"\",\"literal\":\"\",\"proximidad\":\"\",\"distancia\":\"\",\"analisis_s\":\"11\",\"submaterias\":\"\",\"facetas_seleccionadas\":[],\"filtros_omnibox\":[{\"categoria\":\"TEXTO\",\"valores\":[\"contrato\"]}],\"ids_comunas_seleccionadas_mapa\":[]}\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"numero_filas_paginacion\"\r\n\r\n10\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"offset_paginacion\"\r\n\r\n0\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"orden\"\r\n\r\nrecientes\r\n------WebKitFormBoundarybWodITYztLoTBvzF\r\nContent-Disposition: form-data; name=\"personalizacion\"\r\n\r\nfalse\r\n------WebKitFormBoundarybWodITYztLoTBvzF--\r\n",
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <8068285235392354460><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  },
+  {
+    "method": "POST",
+    "url": "https://juris.pjud.cl/busqueda/busqueda_por_texto_autocompletable",
+    "body": "------WebKitFormBoundaryd1JNfU08iB5eUf1M\r\nContent-Disposition: form-data; name=\"_token\"\r\n\r\nIgnyHePKPiMibnkR6BupiEQESLliXGYPPDUSAmHe\r\n------WebKitFormBoundaryd1JNfU08iB5eUf1M\r\nContent-Disposition: form-data; name=\"texto\"\r\n\r\ncontrato\r\n------WebKitFormBoundaryd1JNfU08iB5eUf1M\r\nContent-Disposition: form-data; name=\"id_buscador\"\r\n\r\n528\r\n------WebKitFormBoundaryd1JNfU08iB5eUf1M--\r\n",
+    "status": 200,
+    "responseSnippet": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator (2) .<br><br>Your support ID is: <11224827228621761911><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+  }
+]
